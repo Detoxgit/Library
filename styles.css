@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    box-sizing: border-box;
+}
+
+.form_div{
+    z-index: 10;
+    border:none;
+    margin:auto;
+    
+}
+dialog{
+    border: none;
+    padding: 0;
+    margin:0;
+    border-radius: 20px;
+}
+.form-container{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    padding:50px;
+    max-width:500px;
+    max-height: 600px;
+    background-color: #231F20;
+    color:#EFE6DD;
+    border-radius: 20px;
+    font-size:20px;
+    font-family:Helvetica, sans-serif;
+}
+.form-container input[type=text], .form-container input[type=number]{
+    width:100%;
+    background: #EFE6DD;
+    height:30px;
+    border-radius: 20px;
+    padding:10px;
+}
+.add{
+    cursor: pointer;
+    background-color: #EFE6DD;
+    font-family:Helvetica, sans-serif;
+    height:40px;
+    
+}
+dialog::backdrop{
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px); 
+}
+.head{
+    height:70px;
+    width:100%;
+    background-color: #BB4430;
+    color:#231F20;
+    font-family: Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px;
+    border-bottom: 7px solid #231F20;
+
+}
+h1{
+    font-size:50px;
+}
+.new{
+    cursor:pointer;
+    color:#231F20;
+    border:3px solid #231F20;
+    border-radius: 20px;
+    font-size: 20px;
+    height: 40px;
+    width:125px;
+    padding-top:5px;
+    padding-bottom: 5px;
+    align-self: center;
+    text-align: center;
+    font-weight: 700;
+
+}
+.new:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+body{
+    background-color: #EFE6DD;
+}
+
+.library{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(250px,1fr));
+    gap:10px;
+    padding:30px;
+}
+
+.card{
+    font-family: Helvetica, sans-serif;
+    background-color: #231F20;
+    color:#EFE6DD;
+    display:flex;
+    flex-direction: column;
+    gap:5px;
+    text-align: center;
+    padding:30px;
+    border-radius: 20px;
+
+}
+.remove,.status{
+    font-family: Helvetica, sans-serif;
+    background-color: #F3DFA2;
+    border: none;
+}
